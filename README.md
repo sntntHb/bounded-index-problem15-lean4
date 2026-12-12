@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4940](https://img.shields.io/badge/unsolved--science-PR%20%234940-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4940)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) unconditional **negative resolution** of **Problem 15** from A. I. Bandura and O. B. Skaskiv, *Open problems for entire functions of bounded index in direction*, *Matematychni Studii* **43**(1), 2015, pp. 103–109 (DOI: `10.15330/ms.43.1.103-109`):
 
