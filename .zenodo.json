@@ -1,0 +1,16 @@
+{
+  "title": "Negative Resolution of Problem 15 from Bandura & Skaskiv (2015)",
+  "description": "A complete, standalone Lean 4 (v4.36.0, Init-only) unconditional negative resolution of Problem 15 from A. I. Bandura and O. B. Skaskiv, Open problems for entire functions of bounded index in direction, Matematychni Studii 43(1), 2015, pp. 103–109 (DOI: 10.15330/ms.43.1.103-109):",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
